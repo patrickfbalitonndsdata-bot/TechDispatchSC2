@@ -107,6 +107,11 @@ export const HARDCODED_TECHNICIAN_ROSTER: TechnicianDirectoryEntry[] = [
     aliases: ["Tywaun Walker", "Walker, Tywaun", "Tywaun, Walker", "Walker Tywaun", "Tywaun"],
     airtableLink: "https://airtable.com/appvNeYuPd12aTmxS/shr0FAr0w2PqxcxB9",
   },
+  {
+    name: "Daniel Lysyj",
+    aliases: ["Daniel Lysyj", "Lysyj, Daniel", "Daniel, Lysyj", "Lysyj Daniel", "Daniel"],
+    airtableLink: "https://airtable.com/appvNeYuPd12aTmxS/shrWMBFuWK6lln90R",
+  },
 ];
 
 /**
