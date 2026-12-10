@@ -112,6 +112,11 @@ export const HARDCODED_TECHNICIAN_ROSTER: TechnicianDirectoryEntry[] = [
     aliases: ["Daniel Lysyj", "Lysyj, Daniel", "Daniel, Lysyj", "Lysyj Daniel", "Daniel"],
     airtableLink: "https://airtable.com/appvNeYuPd12aTmxS/shrWMBFuWK6lln90R",
   },
+  {
+    name: "Dalton Overton",
+    aliases: ["Dalton Overton", "Overton, Dalton", "Dalton, Overton", "Overton Dalton", "Dalton"],
+    airtableLink: "https://airtable.com/appvNeYuPd12aTmxS/shrp184ilI1jZBHgM",
+  },
 ];
 
 /**
